@@ -6,4 +6,6 @@
 | ------------------------------------------------------------ | ------ |
 
 ### 終端指令版
+- [查看開發進度](https://github.com/WU-PIN-JUI/Chat-cleaner/projects/3)
 ### gui圖形化介面版
+- [查看開發進度](https://github.com/WU-PIN-JUI/Chat-cleaner/projects/2)
